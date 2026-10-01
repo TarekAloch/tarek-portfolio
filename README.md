@@ -88,6 +88,8 @@ Implementing foundational security measures is essential! This section outlines 
 
 **➡️ [Review Security Hardening Documentation](./Server_Security_Hardening/)** *(Details server-side SSH hardening; see Case Studies for client-side SSH config strategy)*
 
+**🚨 [Postmortem: Cockpit Web Console Exposed to the Internet](./Server_Security_Hardening/CaseStudy_Cockpit_Exposure_Postmortem.md)** *(An admin console left on its default listener, found by a listener sweep and fixed in 7 minutes, with lessons learned)*
+
 ## Other Skills & Tools Explored 💡
 
 Beyond the core T-Pot project, other tools were installed and configured on the server environment, including Cockpit for web-based administration and explorations into Grafana/Prometheus for monitoring.

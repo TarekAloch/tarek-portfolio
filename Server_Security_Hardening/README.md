@@ -19,6 +19,7 @@ Details on these practices are provided in the following documents:
 
 *   **[OCI Ubuntu Hardening Baseline](./OCI_Ubuntu_Hardening_Baseline.md):** Describes essential OS hardening steps (Firewalls, SSH config, user accounts, patching).
 *   **[Secure Remote Access Strategy](./Secure_Remote_Access_Strategy.md):** Details the specific methodology used to secure SSH access.
+*   **[Postmortem: Cockpit Web Console Exposed to the Internet](./CaseStudy_Cockpit_Exposure_Postmortem.md):** 🚨 How a default-open admin console stayed internet-reachable on the honeypot host, how it was found and fixed, and what changed afterwards.
 
 ## Security as a Continuous Process
 
