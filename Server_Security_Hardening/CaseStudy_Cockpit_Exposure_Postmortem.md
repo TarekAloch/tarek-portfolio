@@ -82,7 +82,7 @@ The same check covered every real service listening on a non-loopback address:
 ## ✅ Follow-Up Actions
 
 * [x] Bind Cockpit to `127.0.0.1` (2026-10-01).
-* [ ] Narrow the `8000–9100` rule to the single honeypot port that uses it, delete the four admin-interface rules, then re-audit every cloud rule against the documented baseline.
+* [x] Cloud firewall cleaned up (2026-10-01): removed the `8000–9100` range (its one honeypot port already had its own rule), the four admin-interface rules and a duplicate rule. Every remaining rule is a honeypot port or the SSH admin port, and each removed port was verified as blocked from outside.
 * [ ] Bind the PCP daemons to loopback and disable `rpcbind`.
 * [ ] Rotate the admin password that Cockpit authenticates against, as a precaution.
 * [ ] Add an **exposure check** to the ops repo: list non-loopback listeners (excluding honeypot containers), probe each from outside, and run it after every change.
